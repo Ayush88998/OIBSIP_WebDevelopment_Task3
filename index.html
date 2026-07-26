@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">My Portfolio</div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+            <h1>Hello, I'm Ayush</h1>
+            <h2>Web Developer & Engineering Student</h2>
+            <p>
+                Welcome to my portfolio website. Here you can explore
+                my projects, skills and contact information.
+            </p>
+
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="photo-placeholder">
+                <img src="C:\Users\Ayush\OneDrive\Desktop\IMG20250814220130.jpg" alt="Ayush Photo" height="295px" width="300px" style="border-radius: 5%;">
+            </div>
+        </div>
+
+    </section>
+
+    <section id="about" class="hidden">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+
+            <div class="about-image">
+                <div class="photo-placeholder">
+                    <img src="C:\Users\Ayush\OneDrive\Desktop\IMG20250814220130.jpg" alt="Ayush Photo" height="295px" width="300px" style="border-radius: 5%;">
+                </div>
+            </div>
+
+            <div class="about-text">
+                <p>
+                    I am a Computer Science Engineering student passionate about software development and web technologies. 
+                    I enjoy creating responsive web applications, solving coding problems, and learning new technologies. 
+                    Skilled in C, C++, Python, HTML, CSS, JavaScript, MySQL, and Flask, I am always eager to enhance my knowledge and build impactful projects. 
+                    Currently, I am looking for opportunities to grow as a software developer and contribute to innovative solutions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="projects" class="hidden">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>
+                    File Encryption and Decryption System
+                    (July 2025 - Nov 2025)
+                    - Designed a secure system to encrypt and decrypt files using cryptographic techniques to protect sensitive data from unauthorized access.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>
+                    Face Recognition Based Attendance System
+                    (Feb 2025 - May 2025)
+                    - Implemented an AI-based system to recognize faces and automatically mark attendance.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>
+                    Web-based deepfake media detection
+                    (Feb 2026-May 2026)
+                    - Built a web-based deepfake media detection system using machine learning to identify manipulated images/videos with high accuracy.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="hidden">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-box">
+            <p>Email: ranaayush889@gmail.com</p>
+            <p>Phone: +91 96342 74299</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Ayush Portfolio. All Rights Reserved.</p>
+    </footer>
+
+<script>
+    const hiddenElements = document.querySelectorAll(".hidden");
+
+const observer = new IntersectionObserver((entries)=>{
+    entries.forEach((entry)=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+hiddenElements.forEach((el)=>{
+    observer.observe(el);
+});
+</script>
+</body>
+</html>
